@@ -34,6 +34,7 @@
         <log4j-bom.version>3.0.0-alpha1</log4j-bom.version>
         <apache-commons-lang3.version>3.18.0</apache-commons-lang3.version>
         <snappy-java.version>1.1.10.9</snappy-java.version>
+        <handlebars.version>4.5.2</handlebars.version>
 
         <!--CHS libraries-->
         <ch-boms.version>0.1.42</ch-boms.version>
@@ -65,6 +66,12 @@
                 <groupId>org.xerial.snappy</groupId>
                 <artifactId>snappy-java</artifactId>
                 <version>${snappy-java.version}</version>
+            </dependency>
+            <!-- Override vulnerable transitive versions to address GHSA-r4gv-qr8j-p3pg -->
+            <dependency>
+                <groupId>com.github.jknack</groupId>
+                <artifactId>handlebars</artifactId>
+                <version>${handlebars.version}</version>
             </dependency>
             <dependency>
                 <groupId>uk.gov.companieshouse</groupId>
